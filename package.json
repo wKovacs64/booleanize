@@ -45,7 +45,7 @@
     "@vitest/coverage-v8": "5.1.2",
     "@wkovacs64/oxlint-config": "0.5.1",
     "del-cli": "8.0.1",
-    "oxfmt": "0.81.0",
+    "oxfmt": "0.82.0",
     "oxlint": "1.96.0",
     "oxlint-tsgolint": "7.0.2009",
     "typescript": "7.0.2",
